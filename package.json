@@ -1,0 +1,9 @@
+{
+  "name": "test-cr-pwa-chat-v2",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "nodemailer": "^6.9.13"
+  }
+}

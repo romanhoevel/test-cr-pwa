@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icons/icon-192.png" sizes="192x192" />
+  <title>Test C+R – Chat</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="chat-wrap">
+    <header class="topbar">
+      <div class="brand">
+        <img src="/icons/icon-192.png" alt="" />
+        <div>
+          <h1>Test C+R</h1>
+          <p class="muted small">Täglicher Verlauf • empathischer Chat</p>
+        </div>
+      </div>
+      <div class="lang">
+        <label>
+          <select id="langSel">
+            <option value="de">Deutsch 🇩🇪</option>
+            <option value="en">English 🇬🇧</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <section id="status" class="status"><span id="statusText">Prüfe Verbindung…</span></section>
+    <section id="chat" class="chat"></section>
+
+    <form id="composer" class="composer">
+      <div id="quickReplies" class="quick"></div>
+      <input id="input" autocomplete="off" placeholder="Antwort eingeben…" />
+      <button type="submit" id="sendBtn">Senden</button>
+    </form>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
